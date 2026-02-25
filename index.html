@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StyleFinder — Privacy Policy</title>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --black: #1A1A1A;
+            --charcoal: #2C2C2C;
+            --gold: #C9A96E;
+            --ivory: #FAF8F5;
+            --cream: #F2EDE7;
+            --muted: #8A8478;
+            --text: #3D3A35;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            font-family: 'DM Sans', sans-serif;
+            background: var(--ivory);
+            color: var(--text);
+            line-height: 1.7;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        header {
+            background: var(--black);
+            padding: 48px 24px;
+            text-align: center;
+        }
+
+        header .brand {
+            font-family: 'DM Serif Display', serif;
+            font-size: 28px;
+            color: white;
+            letter-spacing: -0.5px;
+        }
+
+        header .brand span {
+            color: var(--gold);
+        }
+
+        header h1 {
+            font-family: 'DM Serif Display', serif;
+            font-size: 22px;
+            color: white;
+            font-weight: 400;
+            margin-top: 12px;
+            opacity: 0.8;
+        }
+
+        header .effective {
+            font-size: 13px;
+            color: var(--muted);
+            margin-top: 16px;
+            letter-spacing: 0.5px;
+        }
+
+        main {
+            max-width: 680px;
+            margin: 0 auto;
+            padding: 48px 24px 80px;
+        }
+
+        .intro {
+            font-size: 16px;
+            line-height: 1.8;
+            color: var(--muted);
+            margin-bottom: 40px;
+            padding-bottom: 32px;
+            border-bottom: 1px solid var(--cream);
+        }
+
+        section {
+            margin-bottom: 36px;
+        }
+
+        section h2 {
+            font-family: 'DM Serif Display', serif;
+            font-size: 20px;
+            color: var(--black);
+            margin-bottom: 14px;
+            font-weight: 400;
+        }
+
+        section h2::before {
+            content: '';
+            display: inline-block;
+            width: 18px;
+            height: 2px;
+            background: var(--gold);
+            margin-right: 10px;
+            vertical-align: middle;
+        }
+
+        section p, section li {
+            font-size: 15px;
+            color: var(--text);
+            line-height: 1.75;
+            margin-bottom: 10px;
+        }
+
+        section ul {
+            list-style: none;
+            padding-left: 0;
+        }
+
+        section ul li {
+            padding-left: 20px;
+            position: relative;
+        }
+
+        section ul li::before {
+            content: '·';
+            position: absolute;
+            left: 4px;
+            color: var(--gold);
+            font-weight: 700;
+            font-size: 20px;
+            line-height: 1.6;
+        }
+
+        a {
+            color: var(--gold);
+            text-decoration: none;
+            border-bottom: 1px solid transparent;
+            transition: border-color 0.2s;
+        }
+
+        a:hover {
+            border-bottom-color: var(--gold);
+        }
+
+        footer {
+            text-align: center;
+            padding: 32px 24px;
+            border-top: 1px solid var(--cream);
+            max-width: 680px;
+            margin: 0 auto;
+        }
+
+        footer p {
+            font-size: 13px;
+            color: var(--muted);
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="brand">Style<span>Finder</span></div>
+    <h1>Privacy Policy</h1>
+    <p class="effective">Effective Date: February 24, 2026</p>
+</header>
+
+<main>
+    <p class="intro">
+        StyleFinder ("we," "our," or "the App") is committed to protecting your privacy. This policy explains what information we collect, how we use it, and your rights regarding your data.
+    </p>
+
+    <section>
+        <h2>Information We Collect</h2>
+        <p>When you use StyleFinder, we may collect the following:</p>
+        <ul>
+            <li><strong>Photos you upload</strong> — Images you select or capture for fashion search. These are sent to our server for processing and are not stored permanently.</li>
+            <li><strong>Device identifier</strong> — An anonymous device ID used to track daily search usage and enforce free-tier limits.</li>
+            <li><strong>Usage data</strong> — Search counts and timestamps to manage your daily search allowance.</li>
+            <li><strong>Purchase information</strong> — Subscription status is managed entirely by Apple through StoreKit. We do not collect or store payment details.</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>How We Use Your Information</h2>
+        <ul>
+            <li><strong>Image processing</strong> — Your uploaded photos are temporarily sent to third-party APIs (Google Cloud Vision and SerpAPI) to detect clothing items and find visually similar products. Images are processed in real-time and are not stored on our servers after the search completes.</li>
+            <li><strong>Temporary image hosting</strong> — To perform visual searches, your image may be temporarily uploaded to a third-party image hosting service (imgbb) with automatic deletion after 60 seconds.</li>
+            <li><strong>Usage tracking</strong> — We use your anonymous device ID to enforce daily search limits and differentiate between free and premium users.</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>Third-Party Services</h2>
+        <p>StyleFinder uses the following third-party services to provide its features:</p>
+        <ul>
+            <li><strong>Google Cloud Vision API</strong> — For clothing and object detection in images.</li>
+            <li><strong>SerpAPI (Google Lens)</strong> — For finding visually similar products online.</li>
+            <li><strong>imgbb</strong> — For temporary image hosting (auto-deleted after 60 seconds).</li>
+            <li><strong>Apple StoreKit</strong> — For managing in-app purchases and subscriptions.</li>
+        </ul>
+        <p>Each of these services has its own privacy policy. We encourage you to review them.</p>
+    </section>
+
+    <section>
+        <h2>Data Retention</h2>
+        <ul>
+            <li>Uploaded images are processed in real-time and are <strong>not permanently stored</strong> on our servers.</li>
+            <li>Temporarily hosted images on imgbb are automatically deleted within 60 seconds.</li>
+            <li>Search history is stored locally on your device only and is not sent to our servers.</li>
+            <li>Daily usage counts are stored locally on your device and reset each day.</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>Data Sharing</h2>
+        <p>We do not sell, rent, or share your personal information with any third parties for marketing purposes. Your images are only shared with the third-party APIs listed above for the sole purpose of providing fashion search results.</p>
+    </section>
+
+    <section>
+        <h2>Children's Privacy</h2>
+        <p>StyleFinder is not intended for children under 13. We do not knowingly collect personal information from children under 13. If you believe we have inadvertently collected such information, please contact us and we will promptly delete it.</p>
+    </section>
+
+    <section>
+        <h2>Your Rights</h2>
+        <p>You may:</p>
+        <ul>
+            <li>Delete your local search history at any time through the app.</li>
+            <li>Request information about what data we process.</li>
+            <li>Request deletion of any data associated with your device.</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>Changes to This Policy</h2>
+        <p>We may update this privacy policy from time to time. Any changes will be reflected on this page with an updated effective date.</p>
+    </section>
+
+    <section>
+        <h2>Contact Us</h2>
+        <p>If you have questions or concerns about this privacy policy, please contact us at:</p>
+        <p><a href="mailto:ktamiru21@gmail.com">ktamiru21@gmail.com</a></p>
+    </section>
+</main>
+
+<footer>
+    <p>&copy; 2026 StyleFinder. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
